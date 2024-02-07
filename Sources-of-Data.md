@@ -1,0 +1,1 @@
+[Final-NSP1014 Screen Master - Hadia - with SMILES - Copy.xlsx](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/files/14200522/Final-NSP1014.Screen.Master.-.Hadia.-.with.SMILES.-.Copy.xlsx)
