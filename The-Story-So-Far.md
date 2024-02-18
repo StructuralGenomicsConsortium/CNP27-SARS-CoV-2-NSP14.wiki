@@ -1,5 +1,7 @@
 In this project we aim to to explore potent based fragments inhibitors vis NSP14 based on the the data provided by our collaborator in Duke University (see [here](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/wiki/Sources-of-Data).
 this data drove us to focus on the three types of hits:
+
+
 **1- Pyrrole based structure:** the following molecules showed interesting NSP14 activity with no toxicity:
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/assets/133207721/41c261a3-f802-416a-83f3-1546555ead88)
@@ -7,7 +9,7 @@ this data drove us to focus on the three types of hits:
 That's why we decided to study the SAR for this type of molecules after removing all the inactive candidates using Data Warrior.
 ![image](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/assets/133207721/6731714f-cc62-4a99-b697-2716ca3181b0)
 
-**2- Tetra-hydro-indole based structure: **
+**2-Tetra-hydro-indole based structure:**
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/assets/133207721/e2f4df5d-4442-4a7c-b4b5-4f4d7aeb3705)
 
