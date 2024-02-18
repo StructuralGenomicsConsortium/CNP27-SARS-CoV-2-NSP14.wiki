@@ -1,4 +1,4 @@
-In this project we aim to to explore potent based fragments inhibitors vis NSP14 based on the the data provided by our collaborator in Duke University (see [here](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/wiki/Sources-of-Data).
+In this project we aim to to explore potent based fragments inhibitors vis NSP14 based on the the data provided by our collaborator in Duke University (see [here](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/wiki/Sources-of-Data))
 this data drove us to focus on the three types of hits:
 
 
