@@ -17,8 +17,8 @@ That's why we decided to study the SAR for this type of molecules after removing
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/assets/133207721/a41bc213-b696-46e9-9322-2d28f7f26a51)
 
-All the suggested analogues are commercially available that's why we can purchase them to be tested.
-
+All the suggested [analogues](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/files/15068653/MCULE-shipped.compounds.to.Nick.Heaton.lab.xlsx)
+are commercially available and purchased from Mcule, shipped to Nick Heaton's lab-Duke University for testing on 19-04-2024.
 
 
 
