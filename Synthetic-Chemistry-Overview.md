@@ -4,5 +4,10 @@ We suggested the in house-synthesis of the following commercially unavailable an
 The synthesis will be carried out using the amide coupling reaction:
 ![image](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/assets/133207721/63b66d26-c3a0-421f-be3e-26bccf4a6fd7)
 
+We are also thinking to synthesize other analogues as follow by Piramal chemists:
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/assets/133207721/7f7b52a9-296d-428d-acd3-df2c1e8d80cb)
+
+
 
 
