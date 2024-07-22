@@ -4,3 +4,9 @@ https://www.dropbox.com/scl/fi/mbjvpcc8llqir8cbvmdge/NSP14_Combined-4-Point-IC50
 [CTG toxicity - selected compounds.xlsx](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/files/14322235/CTG.toxicity.-.selected.compounds.xlsx)
 [IC50 - selected compounds.xlsx](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/files/14322236/IC50.-.selected.compounds.xlsx)
 [Infection - selected compouds.xlsx](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/files/14322237/Infection.-.selected.compouds.xlsx)
+
+Here is the Data received from Prof. Nick Heaton/ July 2024:
+
+
+[Raw from Prism.xlsx](https://github.com/user-attachments/files/16333432/Raw.from.Prism.xlsx)
+
