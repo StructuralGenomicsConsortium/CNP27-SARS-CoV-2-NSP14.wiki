@@ -7,6 +7,13 @@ https://www.dropbox.com/scl/fi/mbjvpcc8llqir8cbvmdge/NSP14_Combined-4-Point-IC50
 
 Here is the Data received from Prof. Nick Heaton/ July 2024:
 
-
 [Raw from Prism.xlsx](https://github.com/user-attachments/files/16333432/Raw.from.Prism.xlsx)
+[DATA 04072024-Nick-Next nsp14 Target Meeting.zip](https://github.com/user-attachments/files/16333436/DATA.04072024-Nick-Next.nsp14.Target.Meeting.zip)
+
+The PO for purchased analogues in July 2024: 
+[Molport-July-2024-LMG18N3451899-O1.pdf](https://github.com/user-attachments/files/16333491/Molport-July-2024-LMG18N3451899-O1.pdf)
+
+
+
+
 
