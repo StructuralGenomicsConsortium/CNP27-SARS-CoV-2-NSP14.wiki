@@ -20,7 +20,11 @@ That's why we decided to study the SAR for this type of molecules after removing
 All the suggested [analogues](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/files/15068653/MCULE-shipped.compounds.to.Nick.Heaton.lab.xlsx)
 are commercially available and purchased from Mcule, Registered on Signals and shipped to Nick Heaton's lab-Duke University for testing on 19-04-2024, see [here](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/files/15178188/MCULE-shipped.compounds.to.Nick.Heaton.lab.xlsx)
 
-On 17th May 2024, we shipped 7 synthetic molecules (made at UCL) to Nick Heaton's lab for testing. See [here](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/issues/1)
+On 17th May 2024, we shipped 7 synthetic molecules (made at UCL) to Nick Heaton's lab for testing. See [here](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/issues/1).
+On 23rd Aug 2024, 5 compounds shipped to Nick Heaton's lab for testing. See [here](https://github.com/user-attachments/assets/b53bb728-0b9d-41d4-8553-b7f515ce07a0) and also [7 compounds](https://avidd.signalsresearch2.revvitycloud.com/elements/entity/excel:1d8726ff-ef2d-4fa1-aefe-678e160ac445) shipped on 11th Sep 2024 to be tested.
+
+
+
 
 
 
