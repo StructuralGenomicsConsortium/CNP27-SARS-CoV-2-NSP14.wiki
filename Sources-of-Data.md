@@ -13,6 +13,11 @@ Here is the Data received from Prof. Nick Heaton/ July 2024:
 The PO for purchased analogues in July 2024: 
 [Molport-July-2024-LMG18N3451899-O1.pdf](https://github.com/user-attachments/files/16333491/Molport-July-2024-LMG18N3451899-O1.pdf)
 
+[UCL Drugs 0828 Toxicity and IC50 Data (1).xlsx](https://github.com/user-attachments/files/17099724/UCL.Drugs.0828.Toxicity.and.IC50.Data.2.xlsx)
+[UCL Drugs 0828 Toxicity and IC50 Data (2).xlsx](https://github.com/user-attachments/files/17099727/UCL.Drugs.0828.Toxicity.and.IC50.Data.1.xlsx)
+
+[Raw Data- Toxicity of 37 compounds-1st and 2nd shipment.xlsx](https://github.com/user-attachments/files/17099994/Raw.Data-.Toxicity.of.37.compounds-1st.and.2nd.shipment.xlsx)
+
 
 
 
