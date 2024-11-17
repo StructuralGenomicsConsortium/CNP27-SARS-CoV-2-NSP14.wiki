@@ -22,7 +22,9 @@ are commercially available and purchased from Mcule, Registered on Signals and s
 
 On 17th May 2024, we shipped [7 synthetic molecules](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/issues/1) (made at UCL) to Nick Heaton's lab for testing. 
 On 23rd Aug 2024, [5 compounds](https://github.com/user-attachments/assets/b53bb728-0b9d-41d4-8553-b7f515ce07a0) shipped to Nick Heaton's lab for testing and also [7 compounds](https://avidd.signalsresearch2.revvitycloud.com/elements/entity/excel:1d8726ff-ef2d-4fa1-aefe-678e160ac445) shipped on 11th Sep 2024 to be tested.
-Based on these assays, we considered [RA-0138504-02](https://github.com/user-attachments/assets/9f1026a3-6705-46b4-9ece-fdb6142efacf) as the lead hit and all the synthetic routes were designed to study the SAR and make the right and left hand side expansion, see [here](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/issues/5#issuecomment-2481576619)
+Based on these assays, we considered RA-0138504-02 
+![image](https://github.com/user-attachments/assets/e06bebf1-fe87-46f6-9f09-4d59fb71657f)
+as the lead hit and all the synthetic routes were designed to study the SAR and make the right and left hand side expansion, see [here](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/issues/5#issuecomment-2481576619)
 
 
 
