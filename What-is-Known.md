@@ -5,6 +5,8 @@ In 2022, a [paper](https://doi.org/10.1093/nar/gkac1207) from Oxford University 
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP27-SARS-CoV-2-NSP14/assets/133207721/6aaf8c79-49b4-4193-903e-7b908afe7c47)
 
+Other teams have found inhibitors, e.g. in [2025](https://pubs.acs.org/doi/full/10.1021/acs.biochem.4c00490)
+
 
 
 
